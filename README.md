@@ -8,6 +8,8 @@ Current version: **1.7.7** (24 November 2026). Signed with Developer ID and nota
 
 Each release in this repository carries the disk image of that version and its SHA-256; images from 1.0.12 on are notarized by Apple. The app's source code is not published.
 
+As of 1 December 2026, Uncork has been opened on more than 1,400 Macs. This is our own count of Macs, not people; what the app sends is listed at https://uncorkmac.com/en/what-uncork-sends.html
+
 ## Install
 
 Three ways, the same notarized disk image:
