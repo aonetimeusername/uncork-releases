@@ -4,7 +4,7 @@ Uncork is a free Mac app that runs compatible Windows games from your Steam libr
 
 Uncork also installs the Epic Games Store client. For Epic, we have tested installing the client, signing in and installing games, not launching games.
 
-Current version: **1.7.7** (24 November 2026). Signed with Developer ID and notarized by Apple. Official site: https://uncorkmac.com/en/?src=github
+Current version: **1.7.9** (4 December 2026). Signed with Developer ID and notarized by Apple. Official site: https://uncorkmac.com/en/?src=github
 
 Each release in this repository carries the disk image of that version and its SHA-256; images from 1.0.12 on are notarized by Apple. The app's source code is not published.
 
@@ -103,4 +103,4 @@ Uncork (по-русски «Анкорк») запускает совмести�
 
 Uncork также ставит клиент Epic Games Store: мы проверили установку клиента, вход в аккаунт и установку игр. Сами мы проверили 14 игр, на одном маке; в [каталоге на сайте](https://uncorkmac.com/games.html?src=github) 682 записи, у каждой своё основание. Игры с античитом уровня ядра не запустятся. На Mac с процессором Intel Uncork не работает.
 
-Версия 1.7.7 от 24 ноября 2026 года, подписана Developer ID и нотаризована Apple. Исходный код приложения не опубликован. Сайт и установка: https://uncorkmac.com/?src=github
+Версия 1.7.9 от 4 декабря 2026 года, подписана Developer ID и нотаризована Apple. Исходный код приложения не опубликован. Сайт и установка: https://uncorkmac.com/?src=github
