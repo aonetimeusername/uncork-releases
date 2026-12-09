@@ -1,6 +1,6 @@
 # Uncork
 
-Uncork is a free Mac app that runs compatible Windows games from your Steam library on Apple Silicon Macs (M1 or later, or MacBook Neo; macOS 14 or later). Launching those games is free and will stay free, with no Uncork account, payment, subscription, time limit or cap on the number of games.
+Uncork is a free Mac app that runs compatible Windows games from your Steam library on Apple Silicon Macs (M1 or later, or MacBook Neo; macOS 14 or later). Everything in it is free, with no Uncork account, payment, subscription, time limit or cap on the number of games.
 
 Uncork also installs the Epic Games Store client. For Epic, we have tested installing the client, signing in and installing games, not launching games.
 
@@ -67,7 +67,7 @@ Free, with no Uncork account and no payment:
 - "Create app", which turns a game into its own Mac app for the Dock and Spotlight;
 - the mouse check and "Import from Whisky…".
 
-Also free, switched on with one button in the app: direct mouse input, Even frames for single-player games, the in-game panel, frame generation (beta, macOS 26), rewind (beta), 4:3 on the full screen, one-click Content Manager and the race screen for Assetto Corsa, and Logitech G923 force feedback. Some of these features are in beta or work only with certain games or macOS versions.
+Also free, and from version 1.7.9 turned on by the app itself, with no button (it needs an internet connection): direct mouse input, Even frames for single-player games, the in-game panel, frame generation (beta, macOS 26), rewind (beta), 4:3 on the full screen, one-click Content Manager and the race screen for Assetto Corsa, and Logitech G923 force feedback. Some of these features are in beta or work only with certain games or macOS versions.
 
 ## Limits
 
@@ -99,7 +99,7 @@ For help, write to hello@uncork.win or to @uncorkwin on Telegram.
 
 ## По-русски
 
-Uncork (по-русски «Анкорк») запускает совместимые Windows-игры из вашей библиотеки Steam на Mac с Apple Silicon (M1 и новее или MacBook Neo; macOS 14 и новее). Запуск этих игр всегда будет бесплатным и не потребует аккаунта Uncork. Дополнительные функции тоже бесплатны и включаются одной кнопкой в приложении.
+Uncork (по-русски «Анкорк») запускает совместимые Windows-игры из вашей библиотеки Steam на Mac с Apple Silicon (M1 и новее или MacBook Neo; macOS 14 и новее). Всё бесплатно: и запуск игр, и все функции; аккаунт Uncork не нужен. С версии 1.7.9 дополнительные функции включаются сами, без кнопки.
 
 Uncork также ставит клиент Epic Games Store: мы проверили установку клиента, вход в аккаунт и установку игр. Сами мы проверили 14 игр, на одном маке; в [каталоге на сайте](https://uncorkmac.com/games.html?src=github) 682 записи, у каждой своё основание. Игры с античитом уровня ядра не запустятся. На Mac с процессором Intel Uncork не работает.
 
