@@ -104,3 +104,31 @@ Uncork (по-русски «Анкорк») запускает совмести�
 Uncork также ставит клиент Epic Games Store: мы проверили установку клиента, вход в аккаунт и установку игр. Сами мы проверили 14 игр, на одном маке; в [каталоге на сайте](https://uncorkmac.com/games.html?src=github) 682 записи, у каждой своё основание. Игры с античитом уровня ядра не запустятся. На Mac с процессором Intel Uncork не работает.
 
 Версия 1.7.9.1 от 9 декабря 2026 года, подписана Developer ID и нотаризована Apple. Исходный код приложения не опубликован. Сайт и установка: https://uncorkmac.com/?src=github
+
+## 简体中文
+
+Uncork 是一款免费的 Mac 应用，能在 Apple Silicon Mac（M1 或更新芯片，或 MacBook Neo；macOS 14 或更新版本）上运行你 Steam 游戏库里兼容的 Windows 游戏。不支持 Intel Mac。
+
+Uncork 的所有功能都免费：不需要 Uncork 账号，不用付费，没有订阅，不限时长，也不限游戏数量。也不需要 Windows 授权、虚拟机或终端。
+
+首次启动时点击“Prepare everything”，Uncork 会下载 Apple 的图形组件、兼容引擎和 Windows 版 Steam，通常需要 7–9 分钟。之后在 Steam 自己的窗口里登录，安装游戏并点击 Play。Uncork 从不索要你的 Steam 密码或 Steam Guard 验证码。Uncork 也能安装 Epic Games Store 客户端：我们测试了客户端安装、账号登录和游戏安装，没有测试从 Epic 启动游戏。
+
+我们亲自实测过 14 款游戏，只在一台 Mac 上；其他游戏请查网站上的[兼容性目录](https://uncorkmac.com/zh/games.html)。带内核级反作弊的游戏（如 Valorant、Fortnite、Apex Legends、PUBG）无法运行，Uncork 不会绕过保护机制。
+
+Uncork 已使用 Developer ID 签名，并已通过 Apple 公证。应用的源代码没有公开。应用没有广告，也没有第三方统计。uncorkmac.app 上的“Uncork Mac”是另一位作者的独立项目，与我们无关。
+
+官网与下载：https://uncorkmac.com/zh/ 。本仓库的每个版本（Releases）也附有该版本的磁盘映像及其 SHA-256。联系我们：hello@uncork.win
+
+## 繁體中文
+
+Uncork 是一款免費的 Mac 應用程式，能在 Apple Silicon Mac（M1 或更新晶片，或 MacBook Neo；macOS 14 或更新版本）上執行你 Steam 收藏庫裡相容的 Windows 遊戲。不支援 Intel Mac。
+
+Uncork 的所有功能都免費：不需要 Uncork 帳號，不用付費，沒有訂閱，不限時長，也不限遊戲數量。也不需要 Windows 授權、虛擬機器或終端機。
+
+首次啟動時點選「Prepare everything」，Uncork 會下載 Apple 的圖形元件、相容引擎和 Windows 版 Steam，通常需要 7–9 分鐘。之後在 Steam 自己的視窗裡登入，安裝遊戲並點選 Play。Uncork 從不索要你的 Steam 密碼或 Steam Guard 驗證碼。Uncork 也能安裝 Epic Games Store 用戶端：我們測試了用戶端安裝、帳號登入和遊戲安裝，沒有測試從 Epic 啟動遊戲。
+
+我們親自實測過 14 款遊戲，只在一台 Mac 上；其他遊戲請查網站上的[相容性目錄](https://uncorkmac.com/zh/games.html)。帶核心層級反作弊的遊戲（如 Valorant、Fortnite、Apex Legends、PUBG）無法執行，Uncork 不會繞過保護機制。
+
+Uncork 已使用 Developer ID 簽名，並已通過 Apple 公證。應用程式的原始碼沒有公開。應用程式沒有廣告，也沒有第三方統計。uncorkmac.app 上的「Uncork Mac」是另一位作者的獨立專案，與我們無關。
+
+官網與下載（網站提供簡體中文版）：https://uncorkmac.com/zh/ 。本儲存庫的每個版本（Releases）也附有該版本的磁碟映像及其 SHA-256。聯絡我們：hello@uncork.win
